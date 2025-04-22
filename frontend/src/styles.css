@@ -1,0 +1,10 @@
+.header-title {
+    background-color: #2C3E50; /* Dark blue background */
+    color: white; /* White text */
+    text-align: center;
+    padding: 15px; /* Add space inside */
+    font-size: 28px; /* Adjust font size */
+    font-weight: bold; /* Make text bold */
+    margin-top: -70px; /* Move upward */
+    border-bottom: 2px solid #1A252F; /* Optional border */
+}

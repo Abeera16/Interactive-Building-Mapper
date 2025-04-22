@@ -1,0 +1,3971 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2025-02-08T10:07:15Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/3489900",
+        "amenity": "bank",
+        "atm": "yes",
+        "brand": "ایچ بی ایل پاکستان",
+        "brand:ar": "بنك الحبيب المحدود",
+        "brand:pa": "ਐੱਚ ਬੀ ਐੱਲ ਪਾਕਿਸਤਾਨ",
+        "brand:ur": "ایچ بی ایل پاکستان",
+        "brand:wikidata": "Q1566843",
+        "brand:wikipedia": "ur:ایچ بی ایل پاکستان",
+        "brand:wikipedia:ar": "بنك الحبيب المحدود",
+        "brand:wikipedia:pa": "ਐੱਚ ਬੀ ਐੱਲ ਪਾਕਿਸਤਾਨ",
+        "brand:wikipedia:ur": "ایچ بی ایل پاکستان",
+        "building": "yes",
+        "name": "ایچ بی ایل پاکستان",
+        "name:ar": "بنك الحبيب المحدود",
+        "name:en": "Habib Bank Limited",
+        "name:fa": "بانک حبیب",
+        "name:pa": "ਐੱਚ ਬੀ ਐੱਲ ਪਾਕਿਸਤਾਨ",
+        "name:pnb": "ایچ بی ایل پاکستان",
+        "name:sd": "حبيب بئنڪ لميٽڊ",
+        "name:ur": "ایچ بی ایل پاکستان",
+        "old_name": "حبیب بینک لمیٹڈ",
+        "old_name:ur": "حبیب بینک لمیٹڈ",
+        "opening_hours": "09:00-17:30",
+        "short_name": "ایچ بی ایل",
+        "short_name:ur": "ایچ بی ایل",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9848699,
+          33.6432949
+        ]
+      },
+      "id": "relation/3489900"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/16441514",
+        "building": "university",
+        "name": "NUST Business School",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9913369,
+          33.6441035
+        ]
+      },
+      "id": "relation/16441514"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/16441515",
+        "building": "university",
+        "name": "IESE(Institute of Environmental Engineering)",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9897204,
+          33.6479003
+        ]
+      },
+      "id": "relation/16441515"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/16442296",
+        "addr:city": "islamabad",
+        "addr:housenumber": "H12",
+        "addr:postcode": "44000",
+        "addr:street": "Indus Loop",
+        "building": "residential",
+        "building:levels": "4",
+        "name": "Ayesha Hostel",
+        "tourism": "hostel",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9944719,
+          33.6450329
+        ]
+      },
+      "id": "relation/16442296"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/16442297",
+        "building": "yes",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9952103,
+          33.6440694
+        ]
+      },
+      "id": "relation/16442297"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/16448908",
+        "addr:city": "islamabad",
+        "addr:postcode": "44400",
+        "addr:street": "Bolan Road",
+        "building": "yes",
+        "building:levels": "4",
+        "name": "Hajveri",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.986003,
+          33.6391857
+        ]
+      },
+      "id": "relation/16448908"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/16448909",
+        "addr:city": "islamabad",
+        "addr:street": "Indus Loop",
+        "building": "yes",
+        "building:levels": "4",
+        "name": "Zakariya Hostel",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9856496,
+          33.6396925
+        ]
+      },
+      "id": "relation/16448909"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/16448910",
+        "amenity": "university",
+        "building": "school",
+        "name": "NIT",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9846735,
+          33.6404328
+        ]
+      },
+      "id": "relation/16448910"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/16449233",
+        "building": "yes",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9864295,
+          33.642903
+        ]
+      },
+      "id": "relation/16449233"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/208827279",
+        "amenity": "university",
+        "building": "school",
+        "name": "ASAB",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9878609,
+          33.6463637
+        ]
+      },
+      "id": "way/208827279"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/208959445",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.988361,
+          33.6452773
+        ]
+      },
+      "id": "way/208959445"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/208960114",
+        "building": "mosque",
+        "name": "Masjid-e-Rehmat",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9859889,
+          33.6440466
+        ]
+      },
+      "id": "way/208960114"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/208966637",
+        "amenity": "public_building",
+        "building": "yes",
+        "name": "SCME Canteen",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.993524,
+          33.6494099
+        ]
+      },
+      "id": "way/208966637"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/208966900",
+        "amenity": "public_building",
+        "building": "yes",
+        "name": "Student Center and Concordia 1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9902365,
+          33.6464957
+        ]
+      },
+      "id": "way/208966900"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/208969441",
+        "building": "university",
+        "name": "IAEC",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.987781,
+          33.6440906
+        ]
+      },
+      "id": "way/208969441"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209141896",
+        "building": "university",
+        "name": "Head Quarters",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9931015,
+          33.6426063
+        ]
+      },
+      "id": "way/209141896"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209189592",
+        "amenity": "university",
+        "building": "school",
+        "name": "NICE",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9852353,
+          33.6406844
+        ]
+      },
+      "id": "way/209189592"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209650351",
+        "amenity": "cafe",
+        "building": "yes",
+        "internet_access": "wlan",
+        "name": "Concordia 2 (C2)",
+        "smoking": "no",
+        "source": "survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9881169,
+          33.6430025
+        ]
+      },
+      "id": "way/209650351"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209668231",
+        "building": "university",
+        "name": "SMRIMMS",
+        "source": "survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9870543,
+          33.64436
+        ]
+      },
+      "id": "way/209668231"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209670519",
+        "building": "yes",
+        "name": "Central Ac Chiller",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9908793,
+          33.6448536
+        ]
+      },
+      "id": "way/209670519"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209832837",
+        "building": "yes",
+        "leisure": "fitness_centre",
+        "name": "NUST GYM",
+        "source": "survey",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9932086,
+          33.6449249
+        ]
+      },
+      "id": "way/209832837"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209835326",
+        "building": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Zainab Hostel",
+        "rooms": "0",
+        "tourism": "hostel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9940552,
+          33.6455719
+        ]
+      },
+      "id": "way/209835326"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209836754",
+        "building": "university",
+        "building:levels": "3",
+        "height": "30",
+        "name": "SEECS Faculty Block",
+        "school": "SEECS",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.990732,
+          33.6429646
+        ]
+      },
+      "id": "way/209836754"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209836876",
+        "building": "university",
+        "name": "NUST Auditorium",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9932354,
+          33.6432775
+        ]
+      },
+      "id": "way/209836876"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209855639",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9902311,
+          33.6368138
+        ]
+      },
+      "id": "way/209855639"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209972583",
+        "amenity": "university",
+        "building": "school",
+        "name": "SMME workshop",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9906956,
+          33.6361197
+        ]
+      },
+      "id": "way/209972583"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209972722",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9885417,
+          33.634569
+        ]
+      },
+      "id": "way/209972722"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209972723",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9913326,
+          33.6351534
+        ]
+      },
+      "id": "way/209972723"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209972724",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9917624,
+          33.6353149
+        ]
+      },
+      "id": "way/209972724"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209972725",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9892017,
+          33.6345953
+        ]
+      },
+      "id": "way/209972725"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209972726",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.990072,
+          33.6344035
+        ]
+      },
+      "id": "way/209972726"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209972727",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9923276,
+          33.6356289
+        ]
+      },
+      "id": "way/209972727"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/209972728",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9898399,
+          33.6352897
+        ]
+      },
+      "id": "way/209972728"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/213686164",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9987665,
+          33.6437677
+        ]
+      },
+      "id": "way/213686164"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/241253507",
+        "building": "yes",
+        "name": "Nust villas",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9980425,
+          33.6427666
+        ]
+      },
+      "id": "way/241253507"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/241253508",
+        "building": "yes",
+        "name": "Isra Appartments",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9989659,
+          33.6429505
+        ]
+      },
+      "id": "way/241253508"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/241253509",
+        "amenity": "place_of_worship",
+        "building": "mosque",
+        "religion": "muslim",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9991295,
+          33.6424576
+        ]
+      },
+      "id": "way/241253509"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/387676863",
+        "addr:city": "islamabad",
+        "addr:street": "Indus Loop",
+        "building": "yes",
+        "building:levels": "4",
+        "name": "Admin Office",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9848013,
+          33.6446025
+        ]
+      },
+      "id": "way/387676863"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/530126713",
+        "building": "university",
+        "name": "School of Mechanical and Manufacturing Engineering",
+        "operator": "NUST",
+        "website": "https://www.smme.nust.edu.pk/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9893895,
+          33.6361787
+        ]
+      },
+      "id": "way/530126713"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/536942055",
+        "building": "yes",
+        "name": "S3H",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9929978,
+          33.6443561
+        ]
+      },
+      "id": "way/536942055"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/567649271",
+        "building": "yes",
+        "name": "Exam center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9836457,
+          33.6416972
+        ]
+      },
+      "id": "way/567649271"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/661630147",
+        "building": "university",
+        "building:levels": "3",
+        "height": "30",
+        "name": "SEECS PG Block",
+        "school": "SEECS",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9905642,
+          33.6426226
+        ]
+      },
+      "id": "way/661630147"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/661630148",
+        "building": "university",
+        "building:levels": "3",
+        "height": "30",
+        "name": "SEECS UG Block",
+        "school": "SEECS",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9903293,
+          33.6422956
+        ]
+      },
+      "id": "way/661630148"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/670473305",
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "Central Library Cafe",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9917641,
+          33.6418101
+        ]
+      },
+      "id": "way/670473305"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/670475660",
+        "amenity": "cafe",
+        "building": "yes",
+        "cuisine": "burger;pizza;chicken;fish_and_chips;regional",
+        "name": "Margalla Cafe",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9890398,
+          33.6467929
+        ]
+      },
+      "id": "way/670475660"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/670478873",
+        "amenity": "cafe",
+        "building": "yes",
+        "cuisine": "pizza;burger;chicken",
+        "name": "RETRO",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9881174,
+          33.6393508
+        ]
+      },
+      "id": "way/670478873"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/735197801",
+        "amenity": "shelter",
+        "bench": "yes",
+        "bin": "yes",
+        "building": "shed",
+        "name": "IGIS Shed",
+        "shelter_type": "weather_shelter",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9886152,
+          33.6451936
+        ]
+      },
+      "id": "way/735197801"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/738027653",
+        "building": "university",
+        "building:levels": "4",
+        "name": "SADA",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9888142,
+          33.6459721
+        ]
+      },
+      "id": "way/738027653"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1000605231",
+        "addr:city": "islamabad",
+        "addr:housenumber": "123",
+        "addr:postcode": "44000",
+        "addr:street": "Nust Link Road",
+        "building": "yes",
+        "building:levels": "4",
+        "description": "National Science & Technology Park (NSTP) is the first fully integrated science and technology park (STP) and the first STP of the country; the initiative is meticulously aimed at kindling the knowledge economy of Pakistan by stimulating and nurturing inn",
+        "fixme": "If wrong info then kindly correct it",
+        "height": "10",
+        "name": "National Science and Technology Park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9964445,
+          33.6462187
+        ]
+      },
+      "id": "way/1000605231"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1035898772",
+        "building": "yes",
+        "name": "USPE_CASE",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9844129,
+          33.6422533
+        ]
+      },
+      "id": "way/1035898772"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1035938240",
+        "building": "apartments",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9856526,
+          33.643262
+        ]
+      },
+      "id": "way/1035938240"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1035942966",
+        "addr:city": "islamabad",
+        "addr:postcode": "46000",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "SCME",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9930271,
+          33.6491036
+        ]
+      },
+      "id": "way/1035942966"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1056118368",
+        "addr:city": "islamabad",
+        "addr:street": "Scholar Avenue",
+        "building": "yes",
+        "name": "Nust Central Library",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9925126,
+          33.6420369
+        ]
+      },
+      "id": "way/1056118368"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1056121373",
+        "building": "commercial",
+        "name": "CSD NUST",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9985898,
+          33.6455477
+        ]
+      },
+      "id": "way/1056121373"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1056121374",
+        "building": "yes",
+        "name": "NICHE-RCMS",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9978741,
+          33.6461117
+        ]
+      },
+      "id": "way/1056121374"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1056121375",
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "NSTP Cafe",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9969304,
+          33.646463
+        ]
+      },
+      "id": "way/1056121375"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1085692690",
+        "building": "yes",
+        "name": "Gate 10",
+        "office": "security",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9991878,
+          33.64878
+        ]
+      },
+      "id": "way/1085692690"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1085692691",
+        "building": "yes",
+        "name": "Gate 10",
+        "office": "security",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9990389,
+          33.6489841
+        ]
+      },
+      "id": "way/1085692691"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1149587770",
+        "building": "yes",
+        "name": "Bhittai Mess 1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9885082,
+          33.6403279
+        ]
+      },
+      "id": "way/1149587770"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1150520234",
+        "addr:city": "islamabad",
+        "addr:postcode": "44000",
+        "addr:street": "Nust Link Road",
+        "building": "school",
+        "building:levels": "1",
+        "description": "This is a newly built medical school in NUST",
+        "height": "30",
+        "name": "Medical School NUST",
+        "source": "local knowledge",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9949434,
+          33.6482204
+        ]
+      },
+      "id": "way/1150520234"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1152594118",
+        "addr:city": "islamabad",
+        "addr:housenumber": "Khadija HOSTEL",
+        "addr:postcode": "44000",
+        "addr:street": "Indus Loop",
+        "building": "yes",
+        "building:levels": "4",
+        "name": "Khadija Hostel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9948408,
+          33.6445486
+        ]
+      },
+      "id": "way/1152594118"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1152601619",
+        "building": "school",
+        "name": "NUST Creative Learning School",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0020588,
+          33.6450191
+        ]
+      },
+      "id": "way/1152601619"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1152605115",
+        "building": "yes",
+        "name": "Squash court",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9871002,
+          33.6409508
+        ]
+      },
+      "id": "way/1152605115"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1152789399",
+        "building": "yes",
+        "name": "Swimming Pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9947803,
+          33.641922
+        ]
+      },
+      "id": "way/1152789399"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1153465311",
+        "building": "mosque",
+        "building:levels": "2",
+        "name": "Masjid",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9957617,
+          33.6423704
+        ]
+      },
+      "id": "way/1153465311"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1159186153",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.995018,
+          33.645078
+        ]
+      },
+      "id": "way/1159186153"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1159186154",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9948609,
+          33.6452648
+        ]
+      },
+      "id": "way/1159186154"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1159186155",
+        "addr:city": "islamabad",
+        "addr:street": "Buddies Cafe,NUST",
+        "building": "commercial",
+        "building:levels": "4",
+        "name": "Buddies Cafe,NUST",
+        "smoking": "outside",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9945159,
+          33.6414708
+        ]
+      },
+      "id": "way/1159186155"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1159186156",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9939895,
+          33.6411722
+        ]
+      },
+      "id": "way/1159186156"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1159186157",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9937,
+          33.6368145
+        ]
+      },
+      "id": "way/1159186157"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1159186158",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9881991,
+          33.6357711
+        ]
+      },
+      "id": "way/1159186158"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1159186159",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9989791,
+          33.6438768
+        ]
+      },
+      "id": "way/1159186159"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1159186160",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.998664,
+          33.6442821
+        ]
+      },
+      "id": "way/1159186160"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1159186161",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.998452,
+          33.6441704
+        ]
+      },
+      "id": "way/1159186161"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411460",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9888456,
+          33.6469406
+        ]
+      },
+      "id": "way/1213411460"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411462",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9827045,
+          33.644389
+        ]
+      },
+      "id": "way/1213411462"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411463",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9884591,
+          33.6461127
+        ]
+      },
+      "id": "way/1213411463"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411464",
+        "building": "yes",
+        "building:levels": "2",
+        "height": "5",
+        "name": "ASAB Greenhouse",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9874427,
+          33.6465203
+        ]
+      },
+      "id": "way/1213411464"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411465",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9925494,
+          33.6493591
+        ]
+      },
+      "id": "way/1213411465"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411468",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9896667,
+          33.6483818
+        ]
+      },
+      "id": "way/1213411468"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411469",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9894431,
+          33.6483189
+        ]
+      },
+      "id": "way/1213411469"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411470",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9901169,
+          33.6482813
+        ]
+      },
+      "id": "way/1213411470"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411472",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9918229,
+          33.6488016
+        ]
+      },
+      "id": "way/1213411472"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411473",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9915719,
+          33.6488131
+        ]
+      },
+      "id": "way/1213411473"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411478",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.991039,
+          33.6487506
+        ]
+      },
+      "id": "way/1213411478"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411479",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9912452,
+          33.6486601
+        ]
+      },
+      "id": "way/1213411479"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411484",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9923457,
+          33.6488752
+        ]
+      },
+      "id": "way/1213411484"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411488",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9947967,
+          33.6471086
+        ]
+      },
+      "id": "way/1213411488"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411489",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9821623,
+          33.6445578
+        ]
+      },
+      "id": "way/1213411489"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411490",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9819497,
+          33.6448506
+        ]
+      },
+      "id": "way/1213411490"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411493",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9803464,
+          33.6462075
+        ]
+      },
+      "id": "way/1213411493"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411495",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9949381,
+          33.6541215
+        ]
+      },
+      "id": "way/1213411495"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411496",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9947698,
+          33.6539887
+        ]
+      },
+      "id": "way/1213411496"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411497",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9953106,
+          33.6539153
+        ]
+      },
+      "id": "way/1213411497"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411498",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.995255,
+          33.6538268
+        ]
+      },
+      "id": "way/1213411498"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411499",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9950081,
+          33.6539282
+        ]
+      },
+      "id": "way/1213411499"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411500",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9958427,
+          33.6539676
+        ]
+      },
+      "id": "way/1213411500"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411501",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9957001,
+          33.6537365
+        ]
+      },
+      "id": "way/1213411501"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411502",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9963509,
+          33.6534007
+        ]
+      },
+      "id": "way/1213411502"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411503",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9962968,
+          33.6534356
+        ]
+      },
+      "id": "way/1213411503"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411504",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9960883,
+          33.6535432
+        ]
+      },
+      "id": "way/1213411504"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213411505",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9961181,
+          33.6536702
+        ]
+      },
+      "id": "way/1213411505"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442855",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0013962,
+          33.642478
+        ]
+      },
+      "id": "way/1213442855"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442856",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0010561,
+          33.6425717
+        ]
+      },
+      "id": "way/1213442856"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442857",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.001352,
+          33.6421706
+        ]
+      },
+      "id": "way/1213442857"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442858",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0010104,
+          33.6421576
+        ]
+      },
+      "id": "way/1213442858"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442859",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0019417,
+          33.6425216
+        ]
+      },
+      "id": "way/1213442859"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442861",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0010635,
+          33.6413125
+        ]
+      },
+      "id": "way/1213442861"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442864",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9994337,
+          33.642196
+        ]
+      },
+      "id": "way/1213442864"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442865",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9996127,
+          33.6423875
+        ]
+      },
+      "id": "way/1213442865"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442866",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9994757,
+          33.6430303
+        ]
+      },
+      "id": "way/1213442866"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442867",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9994718,
+          33.6428782
+        ]
+      },
+      "id": "way/1213442867"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442868",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9998221,
+          33.6427615
+        ]
+      },
+      "id": "way/1213442868"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442869",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9997963,
+          33.6429994
+        ]
+      },
+      "id": "way/1213442869"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442870",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0002719,
+          33.6427738
+        ]
+      },
+      "id": "way/1213442870"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442871",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9999852,
+          33.6425333
+        ]
+      },
+      "id": "way/1213442871"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442875",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0007062,
+          33.6417717
+        ]
+      },
+      "id": "way/1213442875"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442876",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0004432,
+          33.6421024
+        ]
+      },
+      "id": "way/1213442876"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442877",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0000216,
+          33.6416835
+        ]
+      },
+      "id": "way/1213442877"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442878",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0000809,
+          33.6420685
+        ]
+      },
+      "id": "way/1213442878"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442879",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0006112,
+          33.6410614
+        ]
+      },
+      "id": "way/1213442879"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442880",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0002748,
+          33.6413262
+        ]
+      },
+      "id": "way/1213442880"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442881",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0005034,
+          33.6415055
+        ]
+      },
+      "id": "way/1213442881"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442882",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0001865,
+          33.6414092
+        ]
+      },
+      "id": "way/1213442882"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442888",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0015497,
+          33.6416293
+        ]
+      },
+      "id": "way/1213442888"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442889",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0017049,
+          33.6419649
+        ]
+      },
+      "id": "way/1213442889"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442890",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0020006,
+          33.6419415
+        ]
+      },
+      "id": "way/1213442890"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442893",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0027784,
+          33.6410427
+        ]
+      },
+      "id": "way/1213442893"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442894",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0035371,
+          33.6417016
+        ]
+      },
+      "id": "way/1213442894"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442895",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0034424,
+          33.6414794
+        ]
+      },
+      "id": "way/1213442895"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442896",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0033849,
+          33.6415718
+        ]
+      },
+      "id": "way/1213442896"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442897",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.003943,
+          33.6430259
+        ]
+      },
+      "id": "way/1213442897"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442898",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0036702,
+          33.6430786
+        ]
+      },
+      "id": "way/1213442898"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442899",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0036032,
+          33.6433033
+        ]
+      },
+      "id": "way/1213442899"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442900",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.002318,
+          33.6440029
+        ]
+      },
+      "id": "way/1213442900"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442901",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0023774,
+          33.6444891
+        ]
+      },
+      "id": "way/1213442901"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442902",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0031892,
+          33.6442522
+        ]
+      },
+      "id": "way/1213442902"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442903",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0030626,
+          33.6443903
+        ]
+      },
+      "id": "way/1213442903"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442906",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0013583,
+          33.6451948
+        ]
+      },
+      "id": "way/1213442906"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442907",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.001395,
+          33.6448919
+        ]
+      },
+      "id": "way/1213442907"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442909",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0003076,
+          33.6477627
+        ]
+      },
+      "id": "way/1213442909"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442910",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0001942,
+          33.6480643
+        ]
+      },
+      "id": "way/1213442910"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442911",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9999004,
+          33.6482842
+        ]
+      },
+      "id": "way/1213442911"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442912",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9996905,
+          33.648537
+        ]
+      },
+      "id": "way/1213442912"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442913",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9995236,
+          33.6486546
+        ]
+      },
+      "id": "way/1213442913"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442914",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9996585,
+          33.6487444
+        ]
+      },
+      "id": "way/1213442914"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442915",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.998045,
+          33.6437111
+        ]
+      },
+      "id": "way/1213442915"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442916",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9982333,
+          33.6439661
+        ]
+      },
+      "id": "way/1213442916"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442917",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9980754,
+          33.6440663
+        ]
+      },
+      "id": "way/1213442917"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442924",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9944572,
+          33.6425459
+        ]
+      },
+      "id": "way/1213442924"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442925",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9947612,
+          33.6429157
+        ]
+      },
+      "id": "way/1213442925"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442926",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9957689,
+          33.6429695
+        ]
+      },
+      "id": "way/1213442926"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442946",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9919034,
+          33.6442798
+        ]
+      },
+      "id": "way/1213442946"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213442953",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9918637,
+          33.6453272
+        ]
+      },
+      "id": "way/1213442953"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450014",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9840611,
+          33.6424201
+        ]
+      },
+      "id": "way/1213450014"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450015",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9843965,
+          33.6427999
+        ]
+      },
+      "id": "way/1213450015"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450016",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9841608,
+          33.6426738
+        ]
+      },
+      "id": "way/1213450016"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450034",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9934564,
+          33.6406351
+        ]
+      },
+      "id": "way/1213450034"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450035",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9934068,
+          33.6407127
+        ]
+      },
+      "id": "way/1213450035"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450036",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9933767,
+          33.6407803
+        ]
+      },
+      "id": "way/1213450036"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450037",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9948691,
+          33.6404172
+        ]
+      },
+      "id": "way/1213450037"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450054",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9893077,
+          33.6357618
+        ]
+      },
+      "id": "way/1213450054"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450055",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9890161,
+          33.6357251
+        ]
+      },
+      "id": "way/1213450055"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450056",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9889302,
+          33.635696
+        ]
+      },
+      "id": "way/1213450056"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450057",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9889517,
+          33.635782
+        ]
+      },
+      "id": "way/1213450057"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450058",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9888386,
+          33.6357562
+        ]
+      },
+      "id": "way/1213450058"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450059",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9893424,
+          33.6351171
+        ]
+      },
+      "id": "way/1213450059"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450060",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.98915,
+          33.6352237
+        ]
+      },
+      "id": "way/1213450060"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450061",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9885776,
+          33.6350677
+        ]
+      },
+      "id": "way/1213450061"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450065",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.990912,
+          33.6348859
+        ]
+      },
+      "id": "way/1213450065"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450066",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9909436,
+          33.6347759
+        ]
+      },
+      "id": "way/1213450066"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450067",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9905661,
+          33.6346476
+        ]
+      },
+      "id": "way/1213450067"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450068",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9902925,
+          33.635096
+        ]
+      },
+      "id": "way/1213450068"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450069",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9899353,
+          33.6349292
+        ]
+      },
+      "id": "way/1213450069"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450070",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9898982,
+          33.6342907
+        ]
+      },
+      "id": "way/1213450070"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450076",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9911367,
+          33.6355802
+        ]
+      },
+      "id": "way/1213450076"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450079",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9926624,
+          33.6366764
+        ]
+      },
+      "id": "way/1213450079"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450080",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9925018,
+          33.636611
+        ]
+      },
+      "id": "way/1213450080"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450082",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9926304,
+          33.6356356
+        ]
+      },
+      "id": "way/1213450082"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450083",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9926054,
+          33.6357278
+        ]
+      },
+      "id": "way/1213450083"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450084",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9929789,
+          33.6360139
+        ]
+      },
+      "id": "way/1213450084"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450085",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9920988,
+          33.6359151
+        ]
+      },
+      "id": "way/1213450085"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450086",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9916391,
+          33.6355855
+        ]
+      },
+      "id": "way/1213450086"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450087",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9920307,
+          33.6354177
+        ]
+      },
+      "id": "way/1213450087"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213450089",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9899273,
+          33.6367823
+        ]
+      },
+      "id": "way/1213450089"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213453948",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9947142,
+          33.6438671
+        ]
+      },
+      "id": "way/1213453948"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213453953",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9939251,
+          33.6451345
+        ]
+      },
+      "id": "way/1213453953"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213687793",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9857783,
+          33.6388737
+        ]
+      },
+      "id": "way/1213687793"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213687798",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9855844,
+          33.6393023
+        ]
+      },
+      "id": "way/1213687798"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213687799",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9856197,
+          33.6386398
+        ]
+      },
+      "id": "way/1213687799"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213687803",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9869762,
+          33.6384861
+        ]
+      },
+      "id": "way/1213687803"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213687805",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9878763,
+          33.6397141
+        ]
+      },
+      "id": "way/1213687805"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213729182",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9921056,
+          33.6418202
+        ]
+      },
+      "id": "way/1213729182"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213729183",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9903202,
+          33.6428261
+        ]
+      },
+      "id": "way/1213729183"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213729184",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9908403,
+          33.642669
+        ]
+      },
+      "id": "way/1213729184"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213729185",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9904835,
+          33.6428222
+        ]
+      },
+      "id": "way/1213729185"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213729204",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9858435,
+          33.6427973
+        ]
+      },
+      "id": "way/1213729204"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213729205",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.98621,
+          33.6434747
+        ]
+      },
+      "id": "way/1213729205"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213729206",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9861479,
+          33.6435456
+        ]
+      },
+      "id": "way/1213729206"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213729207",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9860934,
+          33.64311
+        ]
+      },
+      "id": "way/1213729207"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213729213",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9881489,
+          33.6395413
+        ]
+      },
+      "id": "way/1213729213"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213729214",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9880748,
+          33.6394311
+        ]
+      },
+      "id": "way/1213729214"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213729215",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9898309,
+          33.6398542
+        ]
+      },
+      "id": "way/1213729215"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213729217",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9880328,
+          33.6406219
+        ]
+      },
+      "id": "way/1213729217"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213729219",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9859595,
+          33.6403005
+        ]
+      },
+      "id": "way/1213729219"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1213729220",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9858755,
+          33.6404404
+        ]
+      },
+      "id": "way/1213729220"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392838",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9816751,
+          33.6467488
+        ]
+      },
+      "id": "way/1214392838"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392839",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9928833,
+          33.6483646
+        ]
+      },
+      "id": "way/1214392839"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392840",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9931447,
+          33.6474202
+        ]
+      },
+      "id": "way/1214392840"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392841",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.997257,
+          33.6413462
+        ]
+      },
+      "id": "way/1214392841"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392844",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9985997,
+          33.6423493
+        ]
+      },
+      "id": "way/1214392844"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392845",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9984635,
+          33.6422837
+        ]
+      },
+      "id": "way/1214392845"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392846",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9983145,
+          33.6422039
+        ]
+      },
+      "id": "way/1214392846"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392847",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9981739,
+          33.6421437
+        ]
+      },
+      "id": "way/1214392847"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392848",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9980227,
+          33.6420604
+        ]
+      },
+      "id": "way/1214392848"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392849",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9978929,
+          33.6419895
+        ]
+      },
+      "id": "way/1214392849"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392850",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9977566,
+          33.6419186
+        ]
+      },
+      "id": "way/1214392850"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392851",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9976183,
+          33.6418459
+        ]
+      },
+      "id": "way/1214392851"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392852",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9984975,
+          33.6424946
+        ]
+      },
+      "id": "way/1214392852"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392853",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9983932,
+          33.6424361
+        ]
+      },
+      "id": "way/1214392853"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392854",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9982804,
+          33.6423794
+        ]
+      },
+      "id": "way/1214392854"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392855",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9981718,
+          33.6423174
+        ]
+      },
+      "id": "way/1214392855"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392856",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9980675,
+          33.6422642
+        ]
+      },
+      "id": "way/1214392856"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392857",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9979526,
+          33.6422057
+        ]
+      },
+      "id": "way/1214392857"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392858",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9976183,
+          33.6420338
+        ]
+      },
+      "id": "way/1214392858"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392859",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9978418,
+          33.6421508
+        ]
+      },
+      "id": "way/1214392859"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392860",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9977268,
+          33.6420905
+        ]
+      },
+      "id": "way/1214392860"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392861",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9974976,
+          33.6419746
+        ]
+      },
+      "id": "way/1214392861"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392862",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9975831,
+          33.6424839
+        ]
+      },
+      "id": "way/1214392862"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392863",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9973917,
+          33.6424491
+        ]
+      },
+      "id": "way/1214392863"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392865",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9928668,
+          33.6358944
+        ]
+      },
+      "id": "way/1214392865"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1214392866",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9928609,
+          33.6357785
+        ]
+      },
+      "id": "way/1214392866"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1237803729",
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "NUST Cafe",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9891913,
+          33.6417164
+        ]
+      },
+      "id": "way/1237803729"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1253900709",
+        "addr:city": "Islamabad",
+        "addr:street": "NUST H12",
+        "building": "yes",
+        "name": "IGIS",
+        "office": "educational_institution",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9882661,
+          33.6449853
+        ]
+      },
+      "id": "way/1253900709"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1256889785",
+        "addr:city": "islamabad",
+        "addr:postcode": "44000",
+        "addr:street": "H-12",
+        "building": "yes",
+        "height": "0",
+        "name": "South Edge Café (C3-Monal)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9939375,
+          33.6418937
+        ]
+      },
+      "id": "way/1256889785"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1256899758",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9873086,
+          33.6453929
+        ]
+      },
+      "id": "way/1256899758"
+    }
+  ]
+}

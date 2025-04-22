@@ -1,0 +1,33 @@
+.container {
+  padding: 20px;
+  text-align: center;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  flex: 0 0 auto;
+}
+
+.map-container {
+  flex: 1 0 auto;
+  height: 50%;
+}
+
+.table-container {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  margin-top: 20px;
+}
+
+.table-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-container th, .table-container td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
