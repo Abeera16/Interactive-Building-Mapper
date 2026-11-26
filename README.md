@@ -44,16 +44,7 @@ Unnamed map points can be selected directly on the map and given a name, height 
 | **Geospatial data** | OpenStreetMap / Overpass Turbo GeoJSON export |
 | **Serving** | Gunicorn, WhiteNoise |
 
-## 🏗️ Architecture
 
-```mermaid
-flowchart LR
-    OSM[(OpenStreetMap<br/>Overpass GeoJSON)] -->|filter to H-12 bounding box| S[Import scripts<br/>Python]
-    S --> DB[(MySQL / PostgreSQL)]
-    DB <--> API[Django REST API<br/>/api/posts/]
-    API <-->|JSON over HTTP · Axios| UI[React + Leaflet<br/>Vite frontend]
-    UI -->|search · select · add building| User((User))
-```
 
 ## 🔌 API Reference
 
@@ -209,11 +200,7 @@ Open **http://localhost:5173**. Use `npm run dev` (not `npm start`, since this i
 - [ ] Add user authentication for the admin workflow
 - [ ] Deploy the frontend and API with a public demo link
 
-## 🙋 Author
 
-**Abeera Amir**, Computer Science undergraduate at NUST.
-
-[GitHub](https://github.com/Abeera16) · [LinkedIn](https://www.linkedin.com/in/abeera-amir-476aa72b1/)
 
 ---
 
